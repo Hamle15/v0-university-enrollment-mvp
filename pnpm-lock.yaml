@@ -131,6 +131,9 @@ importers:
       react:
         specifier: ^19
         version: 19.0.0
+      react-chatbotify:
+        specifier: ^2.4.1
+        version: 2.4.1(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       react-day-picker:
         specifier: 9.8.0
         version: 9.8.0(react@19.0.0)
@@ -1420,6 +1423,12 @@ packages:
 
   prop-types@15.8.1:
     resolution: {integrity: sha512-oj87CgZICdulUohogVAR7AjlC0327U4el4L6eAvOqCeudMDVU0NThNaV+b9Df4dXgSP1gXMTnPdhfe/2qDH5cg==}
+
+  react-chatbotify@2.4.1:
+    resolution: {integrity: sha512-0uBUSm53VvIN8s74gDbK1mcgE1kHF3scib60RTdeybEw+wRlCDLlvhh/QdXwKJXLOuFVhbrCqonasJuwEbbu3A==}
+    peerDependencies:
+      react: '>=16.14.0'
+      react-dom: '>=16.14.0'
 
   react-day-picker@9.8.0:
     resolution: {integrity: sha512-E0yhhg7R+pdgbl/2toTb0xBhsEAtmAx1l7qjIWYfcxOy8w4rTSVfbtBoSzVVhPwKP/5E9iL38LivzoE3AQDhCQ==}
@@ -2800,6 +2809,11 @@ snapshots:
       loose-envify: 1.4.0
       object-assign: 4.1.1
       react-is: 16.13.1
+
+  react-chatbotify@2.4.1(react-dom@19.0.0(react@19.0.0))(react@19.0.0):
+    dependencies:
+      react: 19.0.0
+      react-dom: 19.0.0(react@19.0.0)
 
   react-day-picker@9.8.0(react@19.0.0):
     dependencies:
